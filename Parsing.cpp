@@ -61,6 +61,7 @@ node_k* Get_Init_Var   (size_t* const i)
     else
     {
         return Not_Error;
+
     }
 
     if (Array_Node[*i].Type != Name)
